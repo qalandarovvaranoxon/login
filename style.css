@@ -1,0 +1,21 @@
+body{
+    background-color: #c31fff;
+}
+.container{
+    background-color: white;
+    margin: auto;
+    box-sizing: border-box;
+    width: 300px;
+    padding: 50px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    top: 100px;
+    position: relative;
+    text-align: center;
+}
+.btn{
+    border-radius: 2px;
+    border: 1 px solid  #1f7eff;
+    background-color: #1f7eff;
+    margin-top: 7px;
+}
